@@ -1,0 +1,16 @@
+ALMA Boutique - Prototipo de tienda en línea (demo)
+====================================================
+1. Descomprime la carpeta completa.
+2. Abre index.html con Chrome o Edge (con internet, para que carguen fotos y tipografías).
+
+Pruebas de la pasarela simulada:
+- Visa aprobada: 4111 1111 1111 1111
+- Mastercard aprobada: 5555 5555 5555 4444
+- Rechazada: 4000 0000 0000 0002
+- Fecha futura cualquiera, CVV 123, código 3D Secure: 123456
+- Cupones: ALMA10 (10%) y BIENVENIDA (15%)
+
+Personalizar:
+- Productos, precios, categorías, datos de contacto: assets/js/data.js
+- Colores y estilos: assets/css/styles.css (variables al inicio)
+- Fotos propias: guárdalas en assets/img/ y cambia "img" en data.js
